@@ -67,6 +67,7 @@ aman = {
 | Project | Description | Tech |
 |--------|-------------|------|
 | 🔌 [javascript-and-mcp](https://github.com/Developer007-web/javascript-and-mcp) | MCP Server integration with JavaScript | Python, MCP |
+| 🔌 [MailMind ](https://github.com/Developer007-web/MailMind) | MCP Server integration with JavaScript | Python, MCP, OAuth |
 | 🔍 [github-profile-analyzer](https://github.com/Developer007-web/github-profile-analyzer) | AI-powered GitHub profile analysis tool | Python, AI |
 | 👁️ [Eye Tracking System](https://github.com/Developer007-web/Eye_Tracking_System) | Real-time iris tracking with MediaPipe & OpenCV | Python, CV |
 | 🧠 [NEURO-WEBSITE](https://github.com/Developer007-web/NEURO-WEBSITE) | Neuroscience research platform for AIIMS | TypeScript |
